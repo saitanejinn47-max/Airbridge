@@ -1,0 +1,16 @@
+{
+  "name": "AirBridge P2P",
+  "short_name": "AirBridge",
+  "description": "Instant P2P File & Clipboard Bridge between iPhone and Chromebook",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
